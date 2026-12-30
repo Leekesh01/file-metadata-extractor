@@ -1,6 +1,8 @@
 
 # Day 006 - 🔍 File Metadata Extractor
 
+<img width="944" height="421" alt="image" src="https://github.com/user-attachments/assets/f550da4c-162e-4b49-8215-28e21d9c9422" />
+
 ## Description
 A browser-based digital forensics utility that extracts
 basic metadata from selected files.
