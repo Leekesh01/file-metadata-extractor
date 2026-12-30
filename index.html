@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Metadata Extractor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>🔍 File Metadata Extractor</h1>
+    <p>Inspect basic metadata from your selected file.</p>
+
+    <section class="upload-box">
+      <label for="fileInput">Choose a file</label>
+      <input type="file" id="fileInput">
+
+      <button id="analyzeBtn">Analyze File</button>
+      <button id="clearBtn" class="secondary">Clear</button>
+    </section>
+
+    <section class="result">
+      <h2>File Information</h2>
+
+      <div class="info">
+        <span>File Name</span>
+        <strong id="fileName">Not available</strong>
+      </div>
+
+      <div class="info">
+        <span>Extension</span>
+        <strong id="extension">Not available</strong>
+      </div>
+
+      <div class="info">
+        <span>File Size</span>
+        <strong id="fileSize">Not available</strong>
+      </div>
+
+      <div class="info">
+        <span>MIME Type</span>
+        <strong id="mimeType">Not available</strong>
+      </div>
+
+      <div class="info">
+        <span>Category</span>
+        <strong id="category">Not available</strong>
+      </div>
+
+      <div class="info">
+        <span>Last Modified</span>
+        <strong id="lastModified">Not available</strong>
+      </div>
+    </section>
+
+    <p id="status" role="status">Select a file to begin.</p>
+
+    <p class="note">
+      Your file is analyzed locally in your browser.
+      It is not uploaded to a server.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
