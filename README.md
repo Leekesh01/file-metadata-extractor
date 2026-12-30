@@ -1,5 +1,5 @@
 
-# Day 006 - 🔍 File Metadata Extractor
+# 🔍 File Metadata Extractor
 
 <img width="944" height="421" alt="image" src="https://github.com/user-attachments/assets/f550da4c-162e-4b49-8215-28e21d9c9422" />
 
@@ -40,4 +40,4 @@ This project does not inspect embedded document metadata,
 EXIF information, or file contents.
 
 ## Challenge
-Day 006 of my 100 Days of Cybersecurity challenge.
+Day 004 of my 100 Days of Cybersecurity challenge.
